@@ -1,0 +1,6 @@
+{
+  "name": "MinuteBite",
+  "description": "An AI-powered rapid food delivery app delivering gourmet dishes worldwide in minutes, with interactive daily menu updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
